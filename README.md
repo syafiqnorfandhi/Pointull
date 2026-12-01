@@ -1,3 +1,7 @@
+https://canva.link/erg6n6m5j6kl8ca
+
+https://youtu.be/LxuQ9iWvEMA
+
 # 프로젝트명 / Project Name
 
 > 한 줄 소개 — 누구의 어떤 문제를 해결하는가
